@@ -1,0 +1,40 @@
+/* Write your CSS here */
+.each-repo-container {
+  background-color: #f8f8ff;
+
+  width: 25%;
+  padding: 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-right: 8px;
+}
+
+.avatar-img {
+  height: 50%;
+  width: 50%;
+}
+
+.stars-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.issues-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.forks-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.stars {
+  height: 20px;
+  width: 100%;
+}

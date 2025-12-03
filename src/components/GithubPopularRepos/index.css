@@ -1,0 +1,31 @@
+/* Write your CSS here */
+.github-bgcontainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 50px;
+}
+
+.heading {
+  font-family: Lobster;
+  font-size: 50px;
+  font-weight: bold;
+  color: black;
+}
+
+.languages-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+
+.unordered-repo-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 50px;
+}
